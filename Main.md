@@ -3,9 +3,7 @@
 
 ## Network Diagram
 
-test image
-
-![mojang copy](https://github.com/user-attachments/assets/eed23ba1-8694-41c7-b9ff-f2faacc42218)
+![265_network](https://github.com/user-attachments/assets/a4e5f803-5602-409a-9cc2-a3219a870632)
 
 ***
 ## IP's
