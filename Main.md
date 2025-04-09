@@ -1,7 +1,7 @@
 # Welcome to the SYS-265_Final_Project wiki!
 ***
 
-# Network Diagram
+## Network Diagram
 
 test image
 
