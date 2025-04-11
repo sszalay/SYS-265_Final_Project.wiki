@@ -3,7 +3,8 @@
 
 ## Network Diagram
 
-![265_network](https://github.com/user-attachments/assets/a4e5f803-5602-409a-9cc2-a3219a870632)
+![netdiag](https://github.com/user-attachments/assets/ce7b06e0-e31f-4a57-9e19-0073a892322f)
+
 
 ***
 ## IP's
